@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: datacheck
+
+server:
+  port: 8081
+
+custom:
+  message: "Welcome to Data Check Service"
+  feature-toggle:
+    enable-logging: true
