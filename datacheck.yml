@@ -9,3 +9,6 @@ custom:
   message: "Welcome to Data Check Service"
   feature-toggle:
     enable-logging: true
+config:
+      import: optional:configserver:http://localhost:8888
+
